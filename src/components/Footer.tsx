@@ -30,14 +30,14 @@ function Footer() {
   ];
   return (
     <footer>
-      <ul className="flex justify-center items-center gap-2 text-2xl mt-4 sm:mt-8">
+      <ul className="flex text-black dark:text-white justify-center items-center gap-2 text-2xl mt-4 sm:mt-8">
         {footer.map((item, index) => (
           <a
             href={item.link}
             target="_blank"
             rel="noopener noreferrer"
             key={index}
-            className="text-white/75 p-3 text-2xl  hover:text-white hover:bg-white/10 rounded-full"
+            className="dark:text-white/75 p-3 text-2xl  hover:dark:text-white hover:dark:bg-white/10 rounded-full"
           >
             <item.icon />
           </a>
